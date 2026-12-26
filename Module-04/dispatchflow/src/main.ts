@@ -57,9 +57,9 @@ async function bootstrap() {
   const document = SwaggerModule.createDocument(app, config);
   SwaggerModule.setup('docs', app, document);
 
-  const port = Number(process.env.PORT) || 4000;
-  await app.listen(port);
-  logger.log(`DispatchFlow running on http://localhost:${port}`);
-  logger.log(`Swagger docs at http://localhost:${port}/docs`);
+const port = Number(process.env.PORT) || 4000;
+  await app.listen(port, '0.0.0.0');
+  logger.log(`DispatchFlow running on port ${port}`);
+  logger.log(`Swagger docs available at /docs`);
 }
 bootstrap();

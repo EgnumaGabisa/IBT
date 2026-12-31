@@ -1,0 +1,4 @@
+*.log
+*.dump
+*.csv
+addis_eats_schema_dump.sql
